@@ -95,6 +95,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
             <button type="submit" class="submit-button">LOGIN</button>
         </form>
+        <?php if ($selected_role !== "Admin") { ?>
+            <p style="margin-top: 15px; font-size: 14px; text-align: center;">New Student? <a href="register.php" style="color: #0b6623; font-weight: bold;">Create an Account</a></p>
+        <?php } ?>
 
         <a href="index.php" class="back-button">← Back to Home</a>
 
